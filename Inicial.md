@@ -218,4 +218,5 @@ Dependendo do número de competidores, os participantes serão divididos em chav
 Para cada grupo, será rodado exatamente 3 partidas para selecionar os melhores bots do grupo.
 
 Manual adaptado por [VGasparini](https://github.com/vgasparini)
+
 Originalmente disponível em https://github.com/topfreegames/top-asteroids-challenge/wiki
