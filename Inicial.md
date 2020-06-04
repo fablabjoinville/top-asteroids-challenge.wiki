@@ -192,7 +192,7 @@ _A interface utiliza os pipes std:in, std:out e std:err para realizar a comunica
 
 Utilize GameState->log(mensagem) para mostrar mensagens de log dentro da partida. Todos logs gerados podem ser vistos na pasta Logs.
 
-## Built-ins
+## Built-ins (apenas Windows e Mac)
 
 Além das interfaces para programação dos bots, o jogo fornece 3 IAs built-ins para o participante testar seus algoritmos.
 
